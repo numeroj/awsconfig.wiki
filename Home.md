@@ -12,3 +12,5 @@ Welcome to the awsconfig wiki!
      * Primary Instance Type: p2.xlarge
      * New limit value: 1
      * Use Case Description: fast.ai MOOC
+
+     AWS users for a while can find they already have access, then skip this step.
